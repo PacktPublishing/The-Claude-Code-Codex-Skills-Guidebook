@@ -1,0 +1,846 @@
+{
+  "title": "Diagram preset catalog",
+  "copyright": "© 2026 Your Name. All rights reserved.",
+  "slides": [
+    {
+      "type": "figure",
+      "title": "two_panel  (arrows: true)",
+      "figure": {
+        "preset": "two_panel",
+        "arrows": true,
+        "left": {
+          "label": "Current setup",
+          "nodes": [
+            {
+              "title": "My laptop",
+              "points": [
+                "Must stay on"
+              ]
+            },
+            {
+              "title": "Manual run",
+              "points": [
+                "Must remember to run"
+              ]
+            },
+            {
+              "title": "Notifications only",
+              "points": [
+                "No saved record"
+              ]
+            }
+          ]
+        },
+        "right": {
+          "label": "New setup",
+          "nodes": [
+            {
+              "title": "Server",
+              "points": [
+                "Always on"
+              ]
+            },
+            {
+              "title": "Scheduled run",
+              "points": [
+                "At a set time"
+              ]
+            },
+            {
+              "title": "Save to files",
+              "points": [
+                "Records accumulate"
+              ]
+            }
+          ]
+        },
+        "note": "Use for: differences in where work runs or who does it",
+        "aside": {
+          "label": "How to read",
+          "points": [
+            "Same criteria, before and after",
+            "Arrows: sequence; no arrows: attributes"
+          ]
+        },
+        "ratio": 0.58
+      },
+      "notes": "Left and right show distinct flows. Enable arrows only for sequences."
+    },
+    {
+      "type": "figure",
+      "title": "two_panel  (arrows: false)",
+      "figure": {
+        "preset": "two_panel",
+        "arrows": false,
+        "left": {
+          "label": "My computer",
+          "nodes": [
+            "Automation stops when off",
+            "Needs a Claude subscription",
+            "Briefing alerts, no saved record"
+          ]
+        },
+        "right": {
+          "label": "Google servers",
+          "nodes": [
+            "An always-on computer",
+            "Runs for you on schedule",
+            "Runs without Claude"
+          ]
+        },
+        "note": "Use for: unordered attributes",
+        "aside": {
+          "label": "How to read",
+          "points": [
+            "Three attributes, no sequence",
+            "No arrows, no implied flow"
+          ]
+        },
+        "ratio": 0.58
+      },
+      "notes": "Unordered items. Disable arrows to avoid implying a flow."
+    },
+    {
+      "type": "figure",
+      "title": "layers",
+      "figure": {
+        "preset": "layers",
+        "layers": [
+          {
+            "label": "Page URL",
+            "note": "Public"
+          },
+          {
+            "label": "Page data",
+            "note": "Loads after login",
+            "accent": true
+          },
+          {
+            "label": "Database rows",
+            "note": "Your own only",
+            "accent": true
+          },
+          {
+            "label": "Admin key",
+            "note": "Server only"
+          }
+        ],
+        "note": "Use for: public vs. restricted access",
+        "aside": {
+          "label": "How to read",
+          "points": [
+            "Anyone can open the URL",
+            "Data requires login",
+            "Only your rows are returned",
+            "Keep admin keys on the server"
+          ]
+        },
+        "ratio": 0.58
+      },
+      "notes": "Each layer differs. Apply accent only to locked or distinct layers."
+    },
+    {
+      "type": "figure",
+      "title": "timeline",
+      "figure": {
+        "preset": "timeline",
+        "marks": [
+          "Task start",
+          "File saved",
+          "Session end"
+        ],
+        "rows": [
+          {
+            "label": "Request",
+            "hits": [
+              true,
+              false,
+              false
+            ]
+          },
+          {
+            "label": "Hook",
+            "hits": [
+              true,
+              true,
+              true
+            ],
+            "accent": true
+          }
+        ],
+        "note": "Use for: guaranteed execution",
+        "aside": {
+          "label": "How to read",
+          "points": [
+            "Filled: runs; empty: skipped",
+            "Hooks run at all three events"
+          ]
+        },
+        "layout": "stack"
+      },
+      "notes": "Compare execution at the same events. Empty dots indicate omissions."
+    },
+    {
+      "type": "figure",
+      "title": "stages  (loop)",
+      "figure": {
+        "preset": "stages",
+        "stages": [
+          {
+            "title": "Plan",
+            "points": [
+              "Define the problem"
+            ]
+          },
+          {
+            "title": "Build",
+            "points": [
+              "Build and refine"
+            ]
+          },
+          {
+            "title": "Reuse",
+            "points": [
+              "Make it reusable"
+            ]
+          }
+        ],
+        "loop": "Reusable work informs the next plan",
+        "note": "Use for: concepts centered on sequence. Check for overlap with the slide 3 diagram first.",
+        "aside": {
+          "label": "How to read",
+          "points": [
+            "One pass from left to right",
+            "Dashed loop feeds reuse into planning"
+          ]
+        },
+        "layout": "stack"
+      },
+      "notes": "Flow left to right; a dashed loop returns from the last stage to the first."
+    },
+    {
+      "type": "figure",
+      "title": "stages  (taper)",
+      "figure": {
+        "preset": "stages",
+        "taper": true,
+        "stages": [
+          {
+            "title": "Total population",
+            "points": [
+              "National population census"
+            ]
+          },
+          {
+            "title": "Labor force",
+            "points": [
+              "Labor force survey"
+            ]
+          },
+          {
+            "title": "Office workers",
+            "points": [
+              "Employment by occupation"
+            ]
+          },
+          {
+            "title": "Target group",
+            "points": [
+              "Estimate"
+            ]
+          }
+        ],
+        "note": "Use for: estimating market size from public statistics",
+        "aside": {
+          "label": "How to read",
+          "points": [
+            "Each stage narrows the population",
+            "Final stage: target estimate"
+          ]
+        },
+        "layout": "stack"
+      },
+      "notes": "Narrow at each stage, estimating the target from the total."
+    },
+    {
+      "type": "figure",
+      "title": "placemap",
+      "figure": {
+        "preset": "placemap",
+        "frame_label": "Claude app screen",
+        "areas": [
+          {
+            "x": 0.0,
+            "w": 0.55,
+            "label": "Chat response",
+            "points": [
+              "Scrolls away as chat grows",
+              "Copy elsewhere to use"
+            ]
+          },
+          {
+            "x": 0.55,
+            "w": 0.45,
+            "label": "Artifact",
+            "points": [
+              "Stays in a separate panel",
+              "Edit directly in the app"
+            ],
+            "accent": true
+          }
+        ],
+        "note": "Use for: differences in where outputs remain",
+        "aside": {
+          "label": "How to read",
+          "points": [
+            "The frame is the app screen",
+            "Left scrolls; right stays"
+          ]
+        },
+        "layout": "stack"
+      },
+      "notes": "Show where things sit in one screen. The frame is the metaphor."
+    },
+    {
+      "type": "figure",
+      "title": "cards",
+      "figure": {
+        "preset": "cards",
+        "cards": [
+          {
+            "title": "Chat",
+            "points": [
+              "Chats and artifacts"
+            ]
+          },
+          {
+            "title": "Cowork",
+            "points": [
+              "My folders and tools"
+            ]
+          },
+          {
+            "title": "Code",
+            "points": [
+              "Outputs saved as files"
+            ]
+          },
+          {
+            "title": "Design",
+            "points": [
+              "Presets and standards"
+            ]
+          }
+        ],
+        "note": "Use for: four-product maps or tool lists",
+        "aside": {
+          "label": "How to read",
+          "points": [
+            "Four peers, no priority",
+            "Choose by what you work with"
+          ]
+        },
+        "ratio": 0.58,
+        "per_row": 2
+      },
+      "notes": "N equal items, with no priority or ordering."
+    },
+    {
+      "type": "figure",
+      "title": "hub",
+      "figure": {
+        "preset": "hub",
+        "hub": {
+          "title": "CLAUDE.md",
+          "points": [
+            "Standards written once"
+          ]
+        },
+        "spokes": [
+          {
+            "title": "Every chat",
+            "points": [
+              "Applied automatically"
+            ]
+          },
+          {
+            "title": "Every output",
+            "points": [
+              "Same tone and rules"
+            ]
+          },
+          {
+            "title": "Next project",
+            "points": [
+              "Copy and reuse"
+            ]
+          }
+        ],
+        "note": "Use for: instructions, reference files, or project knowledge",
+        "aside": {
+          "label": "How to read",
+          "points": [
+            "One reference file, three uses",
+            "Dashed lines mean automatic use"
+          ]
+        },
+        "ratio": 0.58
+      },
+      "notes": "One center applies to several places."
+    },
+    {
+      "type": "figure",
+      "title": "branch",
+      "figure": {
+        "preset": "branch",
+        "condition": "Does the draft show an example?",
+        "condition_points": [
+          "Prompt, code, screen"
+        ],
+        "branches": [
+          {
+            "edge": "Yes",
+            "title": "shot screen comparison",
+            "points": [
+              "Use the draft wording"
+            ],
+            "accent": true
+          },
+          {
+            "edge": "No",
+            "title": "table comparison",
+            "points": [
+              "Compare by attribute"
+            ]
+          }
+        ],
+        "note": "Use for: decision branches, fallback rules, or decision trees.",
+        "aside": {
+          "label": "How to read",
+          "points": [
+            "One condition splits the path",
+            "Show the actual example first"
+          ]
+        },
+        "ratio": 0.58
+      },
+      "notes": "One condition splits the path"
+    },
+    {
+      "type": "figure",
+      "title": "nested",
+      "figure": {
+        "preset": "nested",
+        "rings": [
+          {
+            "label": "Project",
+            "note": "Holds instructions and files"
+          },
+          {
+            "label": "Chat",
+            "note": "Session using those instructions"
+          },
+          {
+            "label": "Artifact",
+            "note": "Output from that chat"
+          }
+        ],
+        "note": "Use for: sessions and transcripts, projects and chats",
+        "aside": {
+          "label": "How to read",
+          "points": [
+            "Outer fully contains inner",
+            "The output is innermost"
+          ]
+        },
+        "ratio": 0.58
+      },
+      "notes": "Containment, narrowing from outside inward."
+    },
+    {
+      "type": "figure",
+      "title": "venn  (2 circles)",
+      "figure": {
+        "preset": "venn",
+        "ratio": 0.58,
+        "sets": [
+          {
+            "label": "Chat",
+            "points": [
+              "Chats and artifacts"
+            ]
+          },
+          {
+            "label": "Cowork",
+            "points": [
+              "Folders and tools"
+            ],
+            "accent": true
+          }
+        ],
+        "overlap": {
+          "label": "Project",
+          "points": [
+            "Instructions and files"
+          ]
+        },
+        "aside": {
+          "label": "How to read",
+          "points": [
+            "Projects are shared by both modes",
+            "Overlap is one shade darker",
+            "Containment: nested; overlap: venn"
+          ]
+        },
+        "note": "Use for: what two tools share"
+      },
+      "notes": "Overlapping sets. nested fully contains; venn partially overlaps."
+    },
+    {
+      "type": "figure",
+      "title": "venn  (3 circles)",
+      "figure": {
+        "preset": "venn",
+        "ratio": 0.58,
+        "sets": [
+          {
+            "label": "Chat",
+            "points": [
+              "Create"
+            ]
+          },
+          {
+            "label": "Cowork",
+            "points": [
+              "Build"
+            ]
+          },
+          {
+            "label": "Code",
+            "points": [
+              "Automate"
+            ],
+            "accent": true
+          }
+        ],
+        "overlap": {
+          "label": "Shared assets"
+        },
+        "aside": {
+          "label": "How to read",
+          "points": [
+            "Center: shared by all three",
+            "More overlap, darker fill",
+            "Three-way overlap: label only",
+            "Four or more: use matrix or cards"
+          ]
+        },
+        "note": "Use for: assets shared by three tools"
+      },
+      "notes": "Three overlapping sets; the center belongs to all three."
+    },
+    {
+      "type": "figure",
+      "title": "matrix",
+      "figure": {
+        "preset": "matrix",
+        "cols": [
+          "Human judgment",
+          "Machine judgment"
+        ],
+        "rows": [
+          "Varies each time",
+          "Always the same"
+        ],
+        "cells": [
+          {
+            "title": "Request",
+            "points": [
+              "Flexible, inconsistent"
+            ]
+          },
+          {
+            "title": "Prompt rules",
+            "points": [
+              "Written rules add consistency"
+            ]
+          },
+          {
+            "title": "Checklist",
+            "points": [
+              "Checked by a person"
+            ]
+          },
+          {
+            "title": "Hook",
+            "points": [
+              "Runs without exception"
+            ],
+            "accent": true
+          }
+        ],
+        "note": "Use for: concepts divided along two axes",
+        "aside": {
+          "label": "How to read",
+          "points": [
+            "Horizontal: who decides",
+            "Vertical: consistent or varied",
+            "Only hooks meet both conditions"
+          ]
+        },
+        "ratio": 0.58
+      },
+      "notes": "Use for two decision axes. Apply accent to one cell only."
+    },
+    {
+      "type": "figure",
+      "title": "bars",
+      "figure": {
+        "preset": "bars",
+        "bars": [
+          {
+            "label": "All workers",
+            "value": 2870,
+            "display": "28.7M"
+          },
+          {
+            "label": "Office workers",
+            "value": 940,
+            "display": "9.4M"
+          },
+          {
+            "label": "Lifelong learners",
+            "value": 280,
+            "display": "2.8M",
+            "accent": true
+          }
+        ],
+        "note": "Use for: market size, limits, or costs. Replace sample figures with sourced data.",
+        "aside": {
+          "label": "How to read",
+          "points": [
+            "Bar length shows proportion",
+            "Use sourced numbers only"
+          ]
+        },
+        "layout": "stack"
+      },
+      "notes": "Numerical comparison. Use sourced numbers only."
+    },
+    {
+      "type": "figure",
+      "title": "area",
+      "figure": {
+        "preset": "area",
+        "x_labels": [
+          "Jan",
+          "Feb",
+          "Mar",
+          "Apr",
+          "May",
+          "Jun",
+          "Jul",
+          "Aug"
+        ],
+        "series": [
+          {
+            "label": "Subscriptions",
+            "values": [
+              14,
+              18,
+              24,
+              30,
+              38,
+              46,
+              56,
+              66
+            ],
+            "display": "66",
+            "accent": true
+          },
+          {
+            "label": "One-off sales",
+            "values": [
+              26,
+              26,
+              24,
+              24,
+              22,
+              22,
+              20,
+              18
+            ],
+            "display": "18"
+          },
+          {
+            "label": "Partnerships",
+            "values": [
+              8,
+              8,
+              10,
+              10,
+              12,
+              12,
+              14,
+              14
+            ],
+            "display": "14"
+          }
+        ],
+        "note": "Use for: revenue mix or cumulative usage. Replace sample figures with sourced data.",
+        "aside": {
+          "label": "How to read",
+          "points": [
+            "Focus band at bottom: flat baseline shows size",
+            "Start the y-axis at zero"
+          ]
+        },
+        "layout": "stack"
+      },
+      "notes": "Stacked trends for changing shares over time. Start y at zero."
+    },
+    {
+      "type": "figure",
+      "title": "kpi",
+      "figure": {
+        "preset": "kpi",
+        "cards": [
+          {
+            "label": "Monthly revenue",
+            "value": "98",
+            "unit": "M KRW",
+            "delta": "▲ 8.9%",
+            "basis": "vs. last month",
+            "accent": true,
+            "spark": [
+              48,
+              52,
+              58,
+              64,
+              72,
+              80,
+              90,
+              98
+            ]
+          },
+          {
+            "label": "New inquiries",
+            "value": "24",
+            "unit": "inquiries",
+            "delta": "▲ 4 inquiries",
+            "basis": "vs. last month"
+          },
+          {
+            "label": "Course completion",
+            "value": "87",
+            "unit": "%",
+            "delta": "▼ 2.1%p",
+            "basis": "vs. last month",
+            "progress": 0.87
+          }
+        ],
+        "note": "Use for: a weekly opening snapshot. Replace sample figures with sourced data.",
+        "aside": {
+          "label": "How to read",
+          "points": [
+            "Accent one focus card only",
+            "Give each delta a comparison basis"
+          ]
+        },
+        "layout": "stack"
+      },
+      "notes": "KPI cards. ▲▼ glyphs convey direction rather than color."
+    },
+    {
+      "type": "figure",
+      "title": "Layout A  layout: full",
+      "figure": {
+        "preset": "layers",
+        "layers": [
+          {
+            "label": "Page URL",
+            "note": "Public"
+          },
+          {
+            "label": "Page data",
+            "note": "After login",
+            "accent": true
+          },
+          {
+            "label": "Database rows",
+            "note": "Your own only",
+            "accent": true
+          }
+        ],
+        "layout": "full"
+      },
+      "notes": "Default: the diagram spans the full width."
+    },
+    {
+      "type": "figure",
+      "title": "Layout B  layout: split",
+      "figure": {
+        "preset": "layers",
+        "layout": "split",
+        "ratio": 0.52,
+        "layers": [
+          {
+            "label": "Page URL",
+            "note": "Public"
+          },
+          {
+            "label": "Page data",
+            "note": "After login",
+            "accent": true
+          },
+          {
+            "label": "Database rows",
+            "note": "Your own only",
+            "accent": true
+          }
+        ],
+        "aside": {
+          "label": "How to read",
+          "points": [
+            "Anyone can open the URL",
+            "Data requires login",
+            "Only your rows are returned"
+          ]
+        }
+      },
+      "notes": "Diagram left, explanation right. Include only what the diagram cannot convey."
+    },
+    {
+      "type": "figure",
+      "title": "Layout C  layout: stack",
+      "figure": {
+        "preset": "layers",
+        "layout": "stack",
+        "layers": [
+          {
+            "label": "Page URL",
+            "note": "Public"
+          },
+          {
+            "label": "Page data",
+            "note": "After login",
+            "accent": true
+          },
+          {
+            "label": "Database rows",
+            "note": "Your own only",
+            "accent": true
+          }
+        ],
+        "aside": {
+          "points": [
+            "Public URL, restricted content",
+            "Each layer has different access"
+          ],
+          "label": "How to read"
+        }
+      },
+      "notes": "Diagram above, explanation below. Use for wide diagrams."
+    }
+  ]
+}

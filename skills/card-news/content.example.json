@@ -1,0 +1,68 @@
+{
+  "meta": {
+    "canvas": "1080x1350",
+    "outdir": "~/Desktop/card-news-example",
+    "_note": "For a new deck, copy this file and replace only cards. meta.outdir is the folder the PNGs land in."
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "eyebrow": "Team operating rules",
+      "title": "Five rules\nthat cut meeting\ntime in half",
+      "sub": "A one-page agreement we apply\nstarting with next week's meeting",
+      "foot_left": "For the whole team",
+      "foot_right": "2026.09"
+    },
+    {
+      "label": "01. Why we need this",
+      "title": "Our meetings end\nwith nothing left",
+      "items": [
+        { "k": "No agenda", "v": "We gather and then look for what to decide" },
+        { "k": "No conclusion", "v": "The talk was long, but nobody knows what was decided" },
+        { "k": "No owner", "v": "Nobody writes down who does what by when" },
+        { "k": "No record", "v": "The next meeting starts the same discussion from scratch" }
+      ],
+      "note": "All four can be fixed **before and after** the meeting, not during it."
+    },
+    {
+      "label": "02. Rules 1 and 2",
+      "title": "No agenda,\nno meeting",
+      "items": [
+        { "k": "Rule 1. Agenda a day ahead", "v": "Separate what to decide from what to share", "accent": true },
+        { "k": "Rule 2. Options for every decision", "v": "Without option A and B, it is chat, not a decision", "accent": true },
+        { "k": "If no agenda arrives", "v": "Cancel that week's meeting. Canceling is a decision too" }
+      ],
+      "note": "Writing the agenda shows half the items can be one message instead."
+    },
+    {
+      "label": "03. Rules 3 and 4",
+      "title": "During the meeting,\nkeep just two rules",
+      "items": [
+        { "k": "Rule 3. Decisions first", "v": "Push sharing items to the end, if time remains", "accent": true },
+        { "k": "Rule 4. Every action gets a name and date", "v": "\"I'll look into it\" is not an action. Who, by when", "accent": true },
+        { "k": "Timer", "v": "Set a time per item; overruns go to the next meeting" }
+      ]
+    },
+    {
+      "label": "04. Rule 5",
+      "title": "Finish the notes\nbefore the meeting ends",
+      "items": [
+        { "k": "Rule 5. Last 3 minutes for notes", "v": "Read aloud three lines: decisions, actions, deferred items", "accent": true },
+        { "k": "Format", "v": "Decisions / actions (owner, due) / next agenda" },
+        { "k": "Storage", "v": "Keep appending to one pinned message in the team channel" }
+      ],
+      "note": "If someone disagrees while you read, fix it on the spot.\n**Nobody reads notes written after the meeting.**"
+    },
+    {
+      "label": "05. Next actions",
+      "title": "Try these at\nnext week's meeting",
+      "items": [
+        { "k": "1. Make an agenda form", "v": "One blank form splitting decision and sharing items", "accent": true },
+        { "k": "2. Put a timer on the first meeting", "v": "10 minutes per item. Overruns go to next week" },
+        { "k": "3. Read the three-line notes aloud", "v": "The facilitator reads them 3 minutes before the end" }
+      ],
+      "foot_left": "Full rules on the team wiki",
+      "foot_right": "6 / 6"
+    }
+  ]
+}

@@ -1,0 +1,244 @@
+{
+  "title": "Getting started with automation",
+  "copyright": "© 2026 Your Name. All rights reserved.",
+  "font": "Noto Sans KR",
+  "theme": "blue-slate",
+  "_meta": {
+    "genre": "lecture",
+    "venue": "vod",
+    "density": {
+      "words_per_slide_max": 40
+    }
+  },
+  "_note": "shot slides load assets/shots/<shot_id>.png beside this file. This example has no images, so dashed placeholders are expected.",
+  "slides": [
+    {
+      "type": "cover",
+      "event": "Staff training, week 3",
+      "meta": "2026-10-07, Seminar Room B",
+      "title": "Getting started with automation",
+      "speaker": "Alex Smith",
+      "notes": "Cover: show the session and venue only, without extra subtitles."
+    },
+    {
+      "type": "bullets",
+      "title": "Learning goals",
+      "lead": "Three outcomes",
+      "items": [
+        "Criteria for automating repeat tasks",
+        "Rules vs. hooks",
+        "Build your first automation"
+      ],
+      "notes": "List outcomes here only; do not repeat them in the recap."
+    },
+    {
+      "type": "divider",
+      "label": "[Theory]",
+      "title": "Where automation starts",
+      "sub": "Two criteria"
+    },
+    {
+      "type": "figure",
+      "title": "Judgment or repetition?",
+      "figure": {
+        "preset": "matrix",
+        "layout": "split",
+        "ratio": 0.6,
+        "cols": [
+          "Human judgment",
+          "Machine judgment"
+        ],
+        "rows": [
+          "Varies each time",
+          "Always the same"
+        ],
+        "cells": [
+          {
+            "title": "Request",
+            "points": [
+              "Flexible, inconsistent"
+            ]
+          },
+          {
+            "title": "Prompt rules",
+            "points": [
+              "Written rules add consistency"
+            ]
+          },
+          {
+            "title": "Checklist",
+            "points": [
+              "Checked by a person"
+            ]
+          },
+          {
+            "title": "Hook",
+            "points": [
+              "Runs without exception"
+            ],
+            "accent": true
+          }
+        ],
+        "aside": {
+          "label": "How to read",
+          "points": [
+            "Bottom right: automate",
+            "Top left: keep manual"
+          ]
+        }
+      },
+      "notes": "Use a matrix for contrasts along two decision axes."
+    },
+    {
+      "type": "figure",
+      "title": "Making automation last",
+      "figure": {
+        "preset": "stages",
+        "layout": "stack",
+        "stages": [
+          {
+            "title": "Plan",
+            "points": [
+              "Define the problem",
+              "Success criteria"
+            ]
+          },
+          {
+            "title": "Build",
+            "points": [
+              "Build and refine"
+            ]
+          },
+          {
+            "title": "Reuse",
+            "points": [
+              "Make it reusable"
+            ]
+          }
+        ],
+        "loop": "Reusable work informs the next plan",
+        "aside": {
+          "label": "Pitfall",
+          "points": [
+            "Stop at building, restart next week"
+          ]
+        }
+      },
+      "notes": "Use stages with a loop for a sequence that feeds back into itself."
+    },
+    {
+      "type": "shot",
+      "title": "Settings screen",
+      "shot": {
+        "shot_id": "settings-hooks",
+        "shot_desc": "Settings > Hooks tab, showing the event list",
+        "layout": "side",
+        "label": "What to check",
+        "points": [
+          "Event name",
+          "Command to run",
+          "Last run time"
+        ]
+      },
+      "notes": "Use a screenshot for details that need visual inspection. Store captures in assets/shots beside the JSON."
+    },
+    {
+      "type": "table",
+      "title": "Requests, rules, hooks",
+      "header": [
+        "Feature",
+        "Request",
+        "Rule",
+        "Hook"
+      ],
+      "widths": [
+        1.2,
+        1,
+        1,
+        1
+      ],
+      "rows": [
+        [
+          "When it runs",
+          "As needed",
+          "Chat start",
+          "Every event"
+        ],
+        [
+          "Risk of omission",
+          "High",
+          "Medium",
+          "None"
+        ],
+        [
+          "Cost to change",
+          "None",
+          "Low",
+          "Medium"
+        ]
+      ],
+      "note": "Use a table for three or more attributes",
+      "notes": "Use a table for three or more attributes."
+    },
+    {
+      "type": "divider",
+      "label": "[Practice]",
+      "title": "Build your first hook"
+    },
+    {
+      "type": "steps",
+      "title": "Practice steps",
+      "items": [
+        {
+          "name": "Pick a task",
+          "desc": "One task repeated last week"
+        },
+        {
+          "name": "Write a command",
+          "desc": "One line is enough"
+        },
+        {
+          "name": "Attach to an event",
+          "desc": "At session end"
+        },
+        {
+          "name": "Run it once",
+          "desc": "Check that it leaves a log"
+        }
+      ],
+      "notes": "The builder adds numbers. This list is for practice steps only."
+    },
+    {
+      "type": "recap",
+      "title": "Recap",
+      "label": "Key concepts",
+      "items": [
+        "Automate repeat tasks with no judgment",
+        "People follow rules; machines run hooks",
+        "Your first hook needs just one command"
+      ],
+      "handoff": "Next week: weekly reports from hook logs"
+    },
+    {
+      "type": "contacts",
+      "title": "Questions and next steps",
+      "items": [
+        {
+          "shot_id": "qr-community",
+          "shot_desc": "Community QR",
+          "label": "Community"
+        },
+        {
+          "shot_id": "qr-materials",
+          "shot_desc": "Practice materials QR",
+          "label": "Practice materials"
+        },
+        {
+          "shot_id": "qr-home",
+          "shot_desc": "Website QR",
+          "label": "Home"
+        }
+      ]
+    }
+  ]
+}

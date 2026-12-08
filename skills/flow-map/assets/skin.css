@@ -1,0 +1,33 @@
+/* Shared diagram skin for the flow-map skill.
+   The base every diagram shares: typography, layout, and the base palette only.
+   Diagram-specific colors and layout go in each file's <style>. Copy this file to <work folder>/framework/skin.css. */
+
+:root{
+  --bg:#f6f5f4; --card:#ffffff; --ink:#31302e; --muted:#615d59; --faint:#a39e98; --line:#dddddd;
+  /* shared accent (blue by default) */
+  --blue:#2563EB; --blue-light:#60A5FA; --blue-dark:#1D4ED8; --blue-soft:#eaf1fe;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);
+  font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+  line-height:1.55;padding:44px 22px 70px;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1180px;margin:0 auto}
+
+header{margin-bottom:26px}
+.eyebrow{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--blue);font-weight:700;margin-bottom:9px}
+h1{font-size:32px;font-weight:700;letter-spacing:-.01em}
+.sub{color:var(--muted);font-size:15px;margin-top:9px;max-width:720px}
+
+/* version stamp - shared by every diagram */
+.stamp{display:inline-block;margin-top:10px;font-size:11.5px;color:var(--faint);background:var(--card);
+  border:1px solid var(--line);border-radius:20px;padding:3px 12px}
+
+/* tag base */
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:3px}
+.tag{font-size:12px;padding:4px 10px;border-radius:7px;background:var(--bg);border:1px solid var(--line);color:var(--muted)}
+.tag.hi{background:var(--blue-soft);border-color:var(--blue);color:var(--blue-dark);font-weight:600}
+
+footer{margin-top:24px;text-align:center;color:var(--faint);font-size:12px}
+
+@media (max-width:860px){ h1{font-size:26px} }
+@media print{ body{background:#fff;padding:0} }

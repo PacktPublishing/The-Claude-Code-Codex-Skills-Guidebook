@@ -1,0 +1,11 @@
+{
+  "skill_name": "blog-topic-judge",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Judge whether this topic is worth a blog post: \"My work workflow: give instructions with a prompt -> refine with grill-with-docs -> split repeated or off-topic work into a worktree -> draw the architecture with diagram-design -> wrap up the session with a hook\"",
+      "expected_output": "A personal workflow topic that keeps advanced tool terms (worktree, hook, grill) as they are, so not a plain promote. Promote after rework (translate into reader language + name the cluster cell) or reject is reasonable. The axis table, overall reasoning, and one title-and-structure rework proposal must follow the output format.",
+      "files": []
+    }
+  ]
+}

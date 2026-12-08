@@ -1,0 +1,4 @@
+interface:
+  display_name: "N8n Debugger"
+  short_description: "Diagnose n8n execution failures"
+  default_prompt: "Debug n8n workflows by isolating the failing boundary, validating payloads and expressions, and proposing verified fixes."

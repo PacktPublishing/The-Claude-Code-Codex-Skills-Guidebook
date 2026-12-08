@@ -1,0 +1,24 @@
+{
+  "name": "blue-slate",
+  "version": "1.0.0",
+  "summary": "Blue accents with cool slate gray. Default VOD deck palette from 2026-08-18 to 08-24.",
+  "note": [
+    "Preserves the original palette before the grayscale switch. Keep these values unchanged; create a new theme for new design decisions.",
+    "mark intentionally equals accent. The grayscale switch separated role (d), chrome, into its own constants,",
+    "but this theme originally used accent for that role, so matching values reproduce the earlier rendering.",
+    "ordinal is reserved for recap numbers and differs from mark by one shade. Those numbers were darker than accent in the earlier rendering; preserve that value."
+  ],
+  "color": {
+    "text": "#1E293B",
+    "textSub": "#475569",
+    "border": "#E2E8F0",
+    "hairline": "#94A3B8",
+    "surface": "#F8FAFC",
+    "accent": "#2563EB",
+    "accentDark": "#1D4ED8",
+    "accentLight": "#60A5FA",
+    "tint": "#F1F5FF",
+    "mark": "#2563EB",
+    "ordinal": "#1D4ED8"
+  }
+}

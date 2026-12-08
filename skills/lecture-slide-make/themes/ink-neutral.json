@@ -1,0 +1,31 @@
+{
+  "name": "ink-neutral",
+  "version": "1.1.0",
+  "summary": "Exactly two values for text and lines: black #000000 and gray #767676. Surfaces use lighter shades of the same gray.",
+  "note": [
+    "Revised 2026-08-24 (1.1.0). #303030 looked faded, so the ink was changed to pure black.",
+    "Text and lines use **only two values**: black #000000 and gray #767676. Secondary text, bullets, arrows,",
+    "chrome, and ordinals share one gray. Previously, secondary text and hairlines differed; the lighter hairlines",
+    "made the whole deck look faint.",
+    "Surfaces (border, tint, surface) express intensity rather than hue. Restricting them to the same two values would remove",
+    "fill-based emphasis, such as good / bad in samples and locked layers in layers.",
+    "Every value has R = G = B. If this invariant breaks, it is no longer this theme.",
+    "Logo strips retain their brand colors and sit outside this theme.",
+    "Emphasis uses brightness, fill, and line weight rather than hue.",
+    "mark and ordinal are intentionally lighter than body text. Making them black would give section labels the same weight as node titles,",
+    "and ordinals the same weight as bold concepts, flattening the hierarchy."
+  ],
+  "color": {
+    "text": "#000000",
+    "textSub": "#767676",
+    "border": "#c9c9c9",
+    "hairline": "#767676",
+    "surface": "#f5f5f5",
+    "accent": "#000000",
+    "accentDark": "#000000",
+    "accentLight": "#767676",
+    "tint": "#e3e3e3",
+    "mark": "#767676",
+    "ordinal": "#767676"
+  }
+}

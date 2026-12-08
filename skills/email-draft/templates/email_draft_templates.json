@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "templates": {
+    "proposal-reply": {
+      "name": "Proposal reply",
+      "description": "Reply to a proposal or collaboration offer with feedback and next steps.",
+      "variables": [
+        "recipient_name",
+        "proposal_topic",
+        "review_comment",
+        "decision_status",
+        "next_step",
+        "timeline"
+      ],
+      "subject": "[Reply] ${proposal_topic}",
+      "body": "${recipient_name},\n\nThank you for sending your proposal for **${proposal_topic}**.\n\nHere is our feedback and the proposed next steps.\n\n| Item | Details |\n|---|---|\n| Feedback | ${review_comment} |\n| Decision | ${decision_status} |\n| Next step | ${next_step} |\n| Preferred timeline | ${timeline} |\n\nPlease let us know if anything needs further clarification.\n\nThank you."
+    },
+    "outbound-call": {
+      "name": "Introductory call invitation",
+      "description": "Invite a new contact to a brief meeting or introductory call.",
+      "variables": [
+        "recipient_name",
+        "company_name",
+        "intro_context",
+        "value_prop",
+        "proposed_slots",
+        "call_to_action"
+      ],
+      "subject": "A brief meeting about ${company_name}",
+      "body": "${recipient_name},\n\n${intro_context}\n\nI am reaching out to see if you would be open to a brief conversation about the following opportunities for ${company_name}.\n\n- ${value_prop}\n- Identify potential areas for collaboration\n- Agree on next steps if there is a fit\n\nWould any of the following times work for you?\n\n| Proposed time | Notes |\n|---|---|\n| ${proposed_slots} | 20~30 minutes |\n\n${call_to_action}\n\nThank you."
+    },
+    "schedule-share": {
+      "name": "Project schedule update",
+      "description": "Share key schedule details and milestones with external project or production partners.",
+      "variables": [
+        "recipient_name",
+        "project_name",
+        "summary_points",
+        "decision_items",
+        "milestone_1_date",
+        "milestone_1_desc",
+        "milestone_2_date",
+        "milestone_2_desc",
+        "final_deadline",
+        "final_goal"
+      ],
+      "subject": "[Schedule update] ${project_name}",
+      "body": "${recipient_name},\n\nHere is the schedule for **${project_name}**.\n\n## Key points\n${summary_points}\n\n## Decisions needed\n${decision_items}\n\n## Timeline\n\n| Date | Milestone |\n|---|---|\n| ${milestone_1_date} | ${milestone_1_desc} |\n| ${milestone_2_date} | ${milestone_2_desc} |\n| ${final_deadline} | ${final_goal} |\n\nPlease review the schedule and let us know if any adjustments are needed.\n\nThank you."
+    }
+  }
+}

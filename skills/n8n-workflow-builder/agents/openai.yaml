@@ -1,0 +1,4 @@
+interface:
+  display_name: "N8n Workflow Builder"
+  short_description: "Design reliable n8n workflows"
+  default_prompt: "Build production-safe n8n workflows with clear node boundaries, stable mappings, retries, and error branches."
